@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+id btn_accessibility
+id btn_start
+id tv_status
+layout activity_main
+string accessibility_service_description
+string app_name
+xml accessibility_service_config

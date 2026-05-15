@@ -1,0 +1,146 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mirror.server"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 网络权限 -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:6:5-67
+12-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:7:5-76
+13-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:8:5-79
+14-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:8:22-76
+15
+16    <!-- 前台服务权限 -->
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:11:5-77
+17-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:11:22-74
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+18-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:12:5-94
+18-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:12:22-91
+19
+20    <!-- 保活 -->
+21    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+21-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:15:5-95
+21-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:15:22-92
+22    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+22-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:16:5-81
+22-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:16:22-78
+23
+24    <permission
+24-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+25        android:name="com.mirror.server.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+25-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+26        android:protectionLevel="signature" />
+26-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+27
+28    <uses-permission android:name="com.mirror.server.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+28-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+28-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+29
+30    <application
+30-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:18:5-56:19
+31        android:allowBackup="true"
+31-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:19:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.12.0] C:\Users\huawei\.gradle\caches\transforms-4\77a856d69bacaab6cb0ea090e07c2b2a\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+35        android:label="手机投屏"
+35-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:20:9-29
+36        android:supportsRtl="true"
+36-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:21:9-35
+37        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar" >
+37-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:22:9-68
+38        <activity
+38-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:24:9-32:20
+39            android:name="com.mirror.server.MainActivity"
+39-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:25:13-41
+40            android:exported="true"
+40-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:26:13-36
+41            android:screenOrientation="portrait" >
+41-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:27:13-49
+42            <intent-filter>
+42-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:28:13-31:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:29:17-69
+43-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:29:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:30:17-77
+45-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:30:27-74
+46            </intent-filter>
+47        </activity>
+48
+49        <!-- 前台服务（承载投屏+Socket） -->
+50        <service
+50-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:35:9-39:63
+51            android:name="com.mirror.server.MirrorForegroundService"
+51-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:36:13-52
+52            android:enabled="true"
+52-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:37:13-35
+53            android:exported="false"
+53-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:38:13-37
+54            android:foregroundServiceType="mediaProjection" />
+54-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:39:13-60
+55
+56        <!-- 无障碍服务（免Root触控） -->
+57        <service
+57-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:42:9-54:19
+58            android:name="com.mirror.server.ControlAccessibilityService"
+58-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:43:13-56
+59            android:enabled="true"
+59-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:44:13-35
+60            android:exported="true"
+60-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:45:13-36
+61            android:label="投屏反向控制"
+61-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:46:13-35
+62            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+62-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:47:13-79
+63            <intent-filter>
+63-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:48:13-50:29
+64                <action android:name="android.accessibilityservice.AccessibilityService" />
+64-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:49:17-92
+64-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:49:25-89
+65            </intent-filter>
+66
+67            <meta-data
+67-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:51:13-53:72
+68                android:name="android.accessibilityservice"
+68-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:52:17-60
+69                android:resource="@xml/accessibility_service_config" />
+69-->E:\jie\moyu\PhoneMirrorServer\app\src\main\AndroidManifest.xml:53:17-69
+70        </service>
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.mirror.server.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\huawei\.gradle\caches\transforms-4\a969867f3b247d3a0da0458099d92bb3\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\huawei\.gradle\caches\transforms-4\1dc65955cdda29fa59c3d0676864eece\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\huawei\.gradle\caches\transforms-4\1dc65955cdda29fa59c3d0676864eece\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\huawei\.gradle\caches\transforms-4\1dc65955cdda29fa59c3d0676864eece\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+82        </provider>
+83    </application>
+84
+85</manifest>

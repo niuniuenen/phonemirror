@@ -1,0 +1,4 @@
+com.mirror.server.test.app-androidTest-0 E:\jie\moyu\PhoneMirrorServer\app\build\generated\res\resValues\androidTest\debug
+com.mirror.server.test.app-mergeDebugAndroidTestResources-1 E:\jie\moyu\PhoneMirrorServer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.mirror.server.test.app-mergeDebugAndroidTestResources-2 E:\jie\moyu\PhoneMirrorServer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.mirror.server.test.app-debugAndroidTest-3 E:\jie\moyu\PhoneMirrorServer\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

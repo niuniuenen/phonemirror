@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#0D1117">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="📱 手机投屏服务端"
+        android:textColor="#E6EDF3"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Phone Mirror Server v1.0"
+        android:textColor="#484F58"
+        android:textSize="12sp" />
+
+    <!-- 分割线 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="24dp"
+        android:background="#21262D" />
+
+    <!-- 步骤一：无障碍服务 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="第一步：开启无障碍服务"
+        android:textColor="#8B949E"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btn_accessibility"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="#161B22"
+        android:textColor="#58A6FF"
+        android:text="① 开启无障碍服务"
+        android:textSize="14sp" />
+
+    <!-- 步骤二：启动服务 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="第二步：启动投屏服务（申请屏幕录制权限）"
+        android:textColor="#8B949E"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btn_start"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:background="#1F6FEB"
+        android:textColor="#FFFFFF"
+        android:text="② 启动投屏服务"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:enabled="false" />
+
+    <!-- 状态显示区 -->
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:padding="16dp"
+        android:background="#161B22"
+        android:textColor="#3FB950"
+        android:textSize="13sp"
+        android:fontFamily="monospace"
+        android:text="等待启动..." />
+
+    <!-- 提示信息 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="24dp"
+        android:background="#21262D" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="💡 使用说明：\n1. 手机开启移动热点（可关闭移动数据）\n2. 电脑连接手机热点\n3. 开启本服务，电脑运行 Python 客户端"
+        android:textColor="#484F58"
+        android:textSize="12sp"
+        android:lineSpacingMultiplier="1.5" />
+
+</LinearLayout>

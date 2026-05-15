@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">允许电脑通过WiFi远程控制手机屏幕（点击、滑动），用于投屏反向控制场景。不收集任何个人数据。</string>
+    <string name="app_name">手机投屏</string>
+</resources>
