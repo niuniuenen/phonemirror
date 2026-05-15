@@ -1,5 +1,7 @@
 # 摸鱼 (Moyu) — Phone Screen Mirroring & Remote Control
 
+[🇨🇳 **中文**](README_zh.md)
+
 > **摸鱼 (mó yú)** is Chinese internet slang for "slacking off" — browse your phone on your work PC, undetected.
 
 Mirror your Android phone screen to a PC over WiFi and control it with mouse & keyboard. **No root required.**
